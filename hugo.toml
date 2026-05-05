@@ -1,0 +1,8 @@
+baseURL = 'https://your-username.github.io/my-blog/'
+locale = 'zh-CN'
+title = '我的博客'
+theme = 'ananke'
+
+[params]
+  description = '欢迎来到我的个人博客'
+  author = 'Your Name'
